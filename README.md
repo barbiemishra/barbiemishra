@@ -1,19 +1,25 @@
-## Hi there 👋
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:FF1493,100:FFB6C1&height=200&section=header&text=Barbie%20Mishra&fontSize=60&fontColor=ffffff)
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=FFB6C1&height=180&section=header&text=Hi,%20I'm%20Barbie&fontColor=ffffff)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=700&size=34&duration=3000&color=FF1493&center=true&vCenter=true&width=700&lines=Python+Developer;Machine+Learning+Enthusiast;Problem+Solver)](https://git.io/typing-svg)
 
-![Python](https://img.shields.io/badge/Python-FF69B4?style=for-the-badge&logo=python&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF1493?style=for-the-badge)!--
-**barbiemishra/barbiemishra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💫 *About Me*
 
-Here are some ideas to get you started:
+```python
+class Barbie:
+    role = "Computer Science Student"
+    focus = ["Python", "Machine Learning"]
+    learning = ["Data Structures", "Algorithms"]
+    open_to = "Collaborating on ML projects"
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    def motto(self):
+        return "Learn. Build. Debug. Repeat."
+```
+
+> ✨ *Turning curiosity into models, and bugs into lessons.*
+
+## 🛠️ *Tech Stack*
+![Python](https://img.shields.io/badge/Python-FF1493?style=for-the-badge&logo=python&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-FF69B4?style=for-the-badge)
+![Anaconda](https://img.shields.io/badge/Anaconda-C71585?style=for-the-badge&logo=anaconda&logoColor=white)
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:FFB6C1,100:FF1493&height=100&section=footer)
