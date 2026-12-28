@@ -1,6 +1,9 @@
 ## Hi there 👋
 
-<!--
+![header](https://capsule-render.vercel.app/api?type=waving&color=FFB6C1&height=180&section=header&text=Hi,%20I'm%20Barbie&fontColor=ffffff)
+
+![Python](https://img.shields.io/badge/Python-FF69B4?style=for-the-badge&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF1493?style=for-the-badge)!--
 **barbiemishra/barbiemishra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
