@@ -32,7 +32,7 @@ class Barbie:
 ## 🦉 *Streak Tracker*
 <p align="center">
   <img src="owl.jpg" alt="Cute owl" width="150"><br>
-  <img src="https://streak-stats.demolab.com?user=barbiemishra&ring=FF1493&fire=FF69B4&currStreakLabel=FF1493&hide_border=true" alt="GitHub streak">
+  <img src="https://streak-stats.demolab.com?user=barbiemishra&ring=FF1493&fire=FF69B4&currStreakLabel=FF1493&hide_border=true&v=2" alt="GitHub streak">
 </p>
 
 ## 🛠️ *Tech Stack*
